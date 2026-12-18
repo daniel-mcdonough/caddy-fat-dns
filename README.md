@@ -31,8 +31,8 @@ One can also build it locally using docker compose. [Watchtower](https://contain
 
 [github.com/caddy-dns/vultr](https://github.com/caddy-dns/vultr)
 
-[github.com/caddy-dns/hetzner](github.com/caddy-dns/hetzner)
+[github.com/caddy-dns/hetzner/v2](https://github.com/caddy-dns/hetzner)
 
-[github.com/caddy-dns/ovh](github.com/caddy-dns/ovh)
+[github.com/caddy-dns/ovh](https://github.com/caddy-dns/ovh)
 
-This repo will build and push to latest every night if the source caddy:builder image has changed.
+This repo checks monthly and rebuilds/pushes `latest` (amd64 + arm64) if the base `caddy:latest` image has changed. DNS modules are unpinned, so each build pulls their latest releases. A manual workflow run always rebuilds.
